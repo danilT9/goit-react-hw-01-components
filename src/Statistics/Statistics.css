@@ -1,0 +1,29 @@
+.statistics {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #333333;
+    color: white;
+    margin-top: 15px;
+    width: 500px;
+    height: 200px;
+    border-radius: 15px;
+}
+.stat-list {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+}
+
+.item {
+    display: flex;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    flex-direction: column;
+}
+
+.label { font-size: 12px; }
+.percentage {font-size: 20px; }

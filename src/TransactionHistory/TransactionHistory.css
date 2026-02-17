@@ -1,0 +1,18 @@
+.transaction-history {
+    width: 700px;
+    background-color: #333333;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+thead {
+    background-color: cyan;
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    background-size: 500px;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
